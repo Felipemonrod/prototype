@@ -1,0 +1,23 @@
+# Compilados
+bin/
+out/
+*.class
+
+# Logs
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
